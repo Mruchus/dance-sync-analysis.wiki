@@ -14,6 +14,7 @@ Welcome to the dance-sync-analysis wiki!
 - trim clips
 - run using command line in python
 - join videos again <br />
+
 10-06-22 Finished syncing videos <br />
 26-07-22 Very much awaited push to git <br />
 
