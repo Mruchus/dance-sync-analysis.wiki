@@ -21,7 +21,7 @@ Welcome to the dance-sync-analysis wiki!
 ## To-do:
 - normalise scoring system
 - format videos to 24fps
-- highlight missmatching limbs
+- highlight mismatching limbs
 - create web app
 
 
