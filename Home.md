@@ -18,10 +18,10 @@ Welcome to the dance-sync-analysis wiki!
 10-06-22 Finished syncing videos <br />
 26-07-22 Very much awaited push to git <br />
 29-07-22 Normalised scoring system <br />
+30-07-22 Format videos to 24fps <br />
+03-08-22 Begin maintenance: refactoring, simplifying <br />
 
 ## To-do:
-
-- format videos to 24fps
 - highlight mismatching limbs
 - create web app
 
