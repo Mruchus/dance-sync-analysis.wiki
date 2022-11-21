@@ -16,6 +16,7 @@ Welcome to the dance-sync-analysis wiki!
 - join videos again <br />
 
 10-06-22 Finished syncing videos <br />
+21-11-22 Refactoring finished <br />
 26-07-22 Very much awaited push to git <br />
 29-07-22 Normalised scoring system <br />
 30-07-22 Format videos to 24fps <br />
