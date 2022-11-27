@@ -24,8 +24,8 @@ Welcome to the dance-sync-analysis wiki!
 
 ## To-do:
 - highlight mismatching limbs
-- create web app
 - resizing function so that both videos are the same width/height
+- output folder to store messy files
 
 
 
